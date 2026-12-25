@@ -1,0 +1,7 @@
+data_*/
+ptbxl/
+ptbdb/
+*.keras
+*.h5
+*.npy
+__pycache__/

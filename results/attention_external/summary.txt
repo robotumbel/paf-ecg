@@ -1,0 +1,12 @@
+                                                  accuracy  macro_f1   se_MI   sp_MI   auroc
+database       setting                 rule                                                 
+PTB Diagnostic threshold refitted, 138 attention    0.8696    0.8425  0.8667  0.8778  0.9517
+                                       mean         0.8986    0.8731  0.9118  0.8611  0.9614
+               zero-shot, 138          attention    0.8739    0.8512  0.8569  0.9222  0.9517
+                                       mean         0.8913    0.8701  0.8765  0.9333  0.9614
+               zero-shot, all          attention    0.8873    0.8667  0.8703  0.9346  0.9565
+                                       mean         0.8975    0.8774  0.8841  0.9346  0.9634
+PTB-XL         zero-shot, all          attention    0.9269    0.9092  0.9100  0.9330  0.9728
+                                       mean         0.9175    0.8979  0.8912  0.9270  0.9708
+PTB-XL: attention only 252 | mean only 190 | exact McNemar p = 0.003666 (5 seeds)
+PTB Diagnostic: attention only 34 | mean only 44 | exact McNemar p = 0.3082 (5 seeds)

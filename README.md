@@ -1,9 +1,10 @@
-# Patient-Aggregated Fusion (PAF) for patient-independent MI detection
+# Pooling heartbeats into a patient-level decision for MI detection
 
 Code, configuration, random seeds, split identifiers and result tables for the
-manuscript *Patient-Aggregated Fusion (PAF): Robust Patient-Independent
-Myocardial Infarction Detection from 12-Lead ECG* (Computers in Biology and
-Medicine, manuscript CIBM-D-26-06413, revision 1).
+manuscript *How many heartbeats are enough? Pooling beats into a patient-level
+decision for myocardial infarction detection from the 12-lead ECG* by Eko Arip
+Winanto and Febby Tri Ramadhanti. Scripts and result folders keep the earlier
+working name PAF (Patient-Aggregated Fusion).
 
 ## Data
 
@@ -38,6 +39,9 @@ Both databases are public on PhysioNet and are not redistributed here.
 | Statistics (CIs, McNemar, Wilcoxon) | `stats_paf_bench.py` | tables in `results/paf_bench_fix/` |
 | Hyperparameter search | `tune_hparams.py` | `results/hparam_search/` |
 | Grad-CAM quantification, faithfulness, sanity, stability | `run_xai.sh` | `results/gradcam_quant_fix/`, `results/xai_faithfulness/` |
+| External test of attention pooling against the mean posterior, 5 seeds, and the beats-per-patient curves | `run_attention_external.ps1` or `./run_gpu.sh eval_attention_external.py` | `results/attention_external/` |
+| Patient-clustered paired tests between pooling rules | `stats_clustered.py` | `results/revision/clustered_tests.csv` |
+| Figures of the PESM manuscript | `make_pesm_figures.py` | `paper/pesm_submission/figures/` |
 | Split support and patient IDs | `split_support.py` | `splits/` |
 | Per-class tables and confusion matrices | `make_revision_tables.py` | `results/revision/` |
 
